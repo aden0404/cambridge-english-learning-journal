@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cambridge English | Learning Journal</title>
+<style>
+:root{
+  --bg:#f4f6f5;--paper:#ffffff;--ink:#243238;--muted:#64747a;
+  --line:#dce4e1;--accent:#426b68;--soft:#eaf1ee;--warm:#f4efe5;
+  --good:#e8f1e9;--shadow:0 8px 28px rgba(35,55,50,.06);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Segoe UI",Arial,sans-serif}
+header{background:#e9efec;border-bottom:1px solid var(--line)}
+.wrap{max-width:1040px;margin:auto;padding:28px 22px}
+.eyebrow{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700}
+h1,h2,h3{line-height:1.25;margin-top:0}
+h1{font-size:clamp(2rem,5vw,3rem);margin:8px 0}
+h2{font-size:1.45rem;margin-bottom:12px}
+h3{font-size:1.05rem;margin-bottom:7px}
+p{margin:8px 0 14px}
+.sub{color:var(--muted);max-width:720px}
+nav{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}
+nav a{color:var(--accent);text-decoration:none;border:1px solid #cbd8d2;border-radius:30px;padding:7px 13px;font-size:.9rem}
+main{max-width:1040px;margin:24px auto;padding:0 22px 60px}
+.grid{display:grid;grid-template-columns:1.15fr .85fr;gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:var(--shadow);margin-bottom:18px}
+.tag{display:inline-block;background:var(--soft);color:var(--accent);padding:3px 10px;border-radius:20px;font-size:.82rem;font-weight:650}
+.muted{color:var(--muted)}
+.quote{border-left:4px solid var(--accent);background:#f3f7f5;padding:12px 16px;border-radius:0 10px 10px 0;margin:12px 0;font-family:Georgia,serif;font-size:1.08rem}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:14px 0}
+.step{background:var(--soft);border-radius:10px;padding:10px;text-align:center}
+.step b{display:block;color:var(--accent)}
+textarea,input{width:100%;font:inherit;border:1px solid #cbd6d1;border-radius:10px;padding:11px;background:#fff;color:var(--ink)}
+textarea{min-height:130px;resize:vertical}
+button{border:0;background:var(--accent);color:white;border-radius:9px;padding:10px 15px;font:inherit;cursor:pointer}
+button.secondary{background:var(--soft);color:var(--accent);border:1px solid #cbd8d2}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:10px}
+.note{background:var(--warm);border-radius:10px;padding:13px 15px}
+ul{padding-left:21px}
+.progress{height:9px;background:#e4eae7;border-radius:20px;overflow:hidden;margin:10px 0}
+.progress span{display:block;height:100%;width:20%;background:var(--accent);transition:width .2s}
+table{width:100%;border-collapse:collapse}
+td,th{text-align:left;padding:9px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--accent);font-weight:700}
+footer{color:var(--muted);font-size:.88rem;text-align:center;padding:20px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}.wrap{padding:23px 18px}main{padding:0 14px 45px}.card{padding:18px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Cambridge English · Grade 7</div>
+    <h1>Learning Journal</h1>
+    <p class="sub">A calm place to understand texts, practise exam answers, collect feedback and keep a record of progress.</p>
+    <nav>
+      <a href="#overview">Overview</a><a href="#lesson">Current lesson</a><a href="#toolkit">Writing toolkit</a><a href="#practice">My practice</a><a href="#record">Learning record</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section id="overview" class="grid">
+    <div class="card">
+      <span class="tag">Current unit · Chapter 1</span>
+      <h2 style="margin-top:12px">The Wildness of Eagles</h2>
+      <p class="muted">Lesson 1.3 · “Higher into the Hills” and “The Eagle” by Alfred, Lord Tennyson</p>
+      <p>Our goal is to explain how writers use language to create meaning and affect the reader. We will build answers step by step, then practise writing independently.</p>
+      <div class="note"><b>Next task:</b> Explain the effect of the figurative language in “The wrinkled sea beneath him crawls.”</div>
+    </div>
+    <div class="card">
+      <h2>Learning progress</h2>
+      <p class="muted">Lesson 1.3 · Progress can be updated as we complete each task.</p>
+      <div class="progress"><span id="bar"></span></div>
+      <p><b id="percent">20%</b> <span class="muted">of this lesson’s checkpoints completed</span></p>
+      <label><input type="checkbox" class="checkpoint" data-index="0"> Understand the poem’s main images</label><br>
+      <label><input type="checkbox" class="checkpoint" data-index="1"> Answer Question 1: impression of the eagle</label><br>
+      <label><input type="checkbox" class="checkpoint" data-index="2"> Understand the simile “like a thunderbolt”</label><br>
+      <label><input type="checkbox" class="checkpoint" data-index="3"> Practise explaining “the sea ... crawls”</label><br>
+      <label><input type="checkbox" class="checkpoint" data-index="4"> Complete a Band 7–8 paragraph independently</label>
+    </div>
+  </section>
+
+  <section id="lesson" class="card">
+    <div class="eyebrow">Lesson notes</div>
+    <h2>1. The poem: “The Eagle”</h2>
+    <p class="muted">Alfred, Lord Tennyson</p>
+    <div class="quote">“He clasps the crag with crooked hands;<br>
+    Close to the sun in lonely lands,<br>
+    Ringed with the azure world, he stands.<br>
+    The wrinkled sea beneath him crawls;<br>
+    He watches from his mountain walls,<br>
+    And like a thunderbolt he falls.”</div>
+    <h3>What we have learned</h3>
+    <ul>
+      <li><b>“clasps the crag”</b> — suggests a firm, powerful grip on the rock.</li>
+      <li><b>“Close to the sun”</b> — creates an impression of great height and isolation.</li>
+      <li><b>“azure”</b> — means bright blue; the eagle seems surrounded by the vast blue world.</li>
+      <li><b>“The wrinkled sea beneath him crawls”</b> — personification; “crawls” makes the sea seem slow and small beneath the eagle.</li>
+      <li><b>“like a thunderbolt he falls”</b> — a simile suggesting sudden, powerful speed.</li>
+    </ul>
+    <div class="note"><b>Important:</b> The poem shows the eagle diving with great speed and force. It does not tell us what happens after the dive, so we should not invent an outcome.</div>
+  </section>
+
+  <section id="toolkit" class="card">
+    <div class="eyebrow">Exam writing toolkit</div>
+    <h2>Point → Evidence → Zoom → Link → Effect</h2>
+    <div class="steps">
+      <div class="step"><b>Point</b><small>Answer the question</small></div>
+      <div class="step"><b>Evidence</b><small>Short quotation</small></div>
+      <div class="step"><b>Zoom</b><small>Explore a word</small></div>
+      <div class="step"><b>Link</b><small>Connect to the idea</small></div>
+      <div class="step"><b>Effect</b><small>Reader’s response</small></div>
+    </div>
+    <h3>Band 7–8 example</h3>
+    <div class="quote">“And like a thunderbolt he falls.”</div>
+    <p>Tennyson uses a simile in the phrase “like a thunderbolt he falls” to emphasise the eagle’s incredible speed and power. The word “thunderbolt” suggests something sudden, forceful and unstoppable, helping the reader imagine the eagle diving rapidly from the mountain. This creates a feeling of awe and excitement because the eagle changes from being still and watchful to moving with tremendous speed. The simile therefore presents the eagle as a powerful and majestic creature.</p>
+    <p class="muted">Why it works: it identifies the technique, selects evidence, zooms in on a key word, explains the image and describes the reader’s response.</p>
+  </section>
+
+  <section id="practice" class="card">
+    <div class="eyebrow">Your next practice task</div>
+    <h2>Explain the effect of figurative language</h2>
+    <div class="quote">“The wrinkled sea beneath him crawls.”</div>
+    <p>Write one paragraph. Think about what “crawls” suggests, the picture it creates, and how the sea appears in comparison with the eagle.</p>
+    <textarea id="answer" placeholder="Write your paragraph here..."></textarea>
+    <div class="actions">
+      <button onclick="saveAnswer()">Save my answer</button>
+      <button class="secondary" onclick="downloadRecord()">Download learning record</button>
+    </div>
+    <p id="saved" class="muted" aria-live="polite">Your writing is saved in this browser when you select “Save my answer”.</p>
+  </section>
+
+  <section id="record" class="card">
+    <div class="eyebrow">My learning record</div>
+    <h2>What I have learned</h2>
+    <table>
+      <tr><th>Question / skill</th><th>Progress</th><th>Key learning</th></tr>
+      <tr><td>Question 1: What impression of the eagle does the poet create?</td><td>Discussed</td><td>The eagle appears powerful, majestic, watchful and in control.</td></tr>
+      <tr><td>Question 2b: Effect of figurative language</td><td>Model studied</td><td>Explain the technique, key word, image and reader response.</td></tr>
+      <tr><td>Next practice</td><td>To attempt</td><td>“The wrinkled sea beneath him crawls.”</td></tr>
+    </table>
+    <h3 style="margin-top:20px">My notes / feedback from lessons</h3>
+    <textarea id="notes" placeholder="Add new vocabulary, feedback, marks, corrections or questions to revisit..."></textarea>
+    <div class="actions"><button onclick="saveNotes()">Save notes</button></div>
+    <p id="notesSaved" class="muted" aria-live="polite"></p>
+  </section>
+</main>
+<footer>Cambridge English Learning Journal · Your progress belongs to your learning journey.</footer>
+<script>
+const keys={answer:"eagles_lesson13_answer",notes:"eagles_lesson13_notes",checks:"eagles_lesson13_checks"};
+const answer=document.getElementById("answer"), notes=document.getElementById("notes");
+answer.value=localStorage.getItem(keys.answer)||"";
+notes.value=localStorage.getItem(keys.notes)||"";
+function saveAnswer(){localStorage.setItem(keys.answer,answer.value);document.getElementById("saved").textContent="Saved on this device."}
+function saveNotes(){localStorage.setItem(keys.notes,notes.value);document.getElementById("notesSaved").textContent="Notes saved on this device."}
+function updateChecks(){
+ const boxes=[...document.querySelectorAll(".checkpoint")];
+ const saved=JSON.parse(localStorage.getItem(keys.checks)||"[]");
+ boxes.forEach((b,i)=>b.checked=!!saved[i]);
+ const done=boxes.filter(b=>b.checked).length;
+ document.getElementById("bar").style.width=(done/boxes.length*100)+"%";
+ document.getElementById("percent").textContent=Math.round(done/boxes.length*100)+"%";
+}
+document.querySelectorAll(".checkpoint").forEach(b=>b.addEventListener("change",()=>{
+ const checks=[...document.querySelectorAll(".checkpoint")].map(x=>x.checked);
+ localStorage.setItem(keys.checks,JSON.stringify(checks));updateChecks();
+}));
+function downloadRecord(){
+ const data={lesson:"Chapter 1, Lesson 1.3 — The Wildness of Eagles",answer:answer.value,notes:notes.value,checkpoints:JSON.parse(localStorage.getItem(keys.checks)||"[]"),updated:new Date().toLocaleString()};
+ const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});
+ const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="english-learning-record-lesson-1-3.json";a.click();URL.revokeObjectURL(a.href);
+}
+updateChecks();
+</script>
+</body>
+</html>
